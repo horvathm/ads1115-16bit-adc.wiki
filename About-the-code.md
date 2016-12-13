@@ -1,2 +1,2 @@
 
-- github mérések leírása wikiben.
+- github meg programkódról leírás wikiben

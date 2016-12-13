@@ -1,0 +1,2 @@
+
+- github mérések leírása wikiben.

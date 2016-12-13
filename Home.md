@@ -7,6 +7,3 @@ I2c address selection
 The ADS1113/4/5 have one address pin, ADDR, that sets the I2c Address. This pin can be connected to This pin can be connected to ground, VDD, SDA, or SCL, allowing four addresses to be selected . 
 You can select the desired address in ADS1115Sensor's constructor: 
 adc = new ADS1115Sensor(AdcAddress.GND);   
-Rcommended to clamp the signal with external Schottky diodes
-To prevent the ESD diodes from turning on, the absolute voltage on any input ust stay within the following range: GND – 0.3V < AINx < VDD + 0.3V 
-when measuring single-ended inputs the negative range of the output codes are not used 

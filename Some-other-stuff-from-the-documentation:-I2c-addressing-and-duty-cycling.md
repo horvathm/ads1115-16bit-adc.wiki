@@ -6,4 +6,5 @@ For many applications, the improved performance at low data rates may not be req
 
 The ADS1113/4/5 have one address pin, ADDR, that sets the I2c Address. This pin can be connected to This pin can be connected to ground, VDD, SDA, or SCL, allowing four addresses to be selected . 
 You can select the desired address in ADS1115Sensor's constructor: 
+
 `adc = new ADS1115Sensor(AdcAddress.GND);   `
